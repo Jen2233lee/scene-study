@@ -1,0 +1,31 @@
+html, body { background: #808080; }
+.jspsych-display-element { color: #111; font-size: 18px; }
+.jspsych-content { max-width: 1000px; }
+.text-page { background: #f4f4f4; padding: 24px 36px; border-radius: 6px; text-align: left; line-height: 1.6; max-width: 820px; margin: 0 auto; }
+.text-page h2 { margin-top: 0; }
+.reminder { font-weight: bold; }
+.fixation { font-size: 60px; color: #000; }
+.stim { max-width: 80vw; max-height: 75vh; width: auto; height: auto; display: block; margin: 0 auto; }
+.jspsych-content-wrapper:has(.stim) .jspsych-content { max-width: none; }
+.rating-q { font-size: 24px; background: #f4f4f4; padding: 16px 24px; border-radius: 6px; }
+.jspsych-html-button-response-btngroup.jspsych-btn-group-flex { gap: 8px; justify-content: center; }
+.rate-btn { width: 84px; height: 84px; font-size: 26px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px; }
+.rate-btn .anchor { font-size: 12px; line-height: 1.1; margin-top: 4px; white-space: normal; }
+.jspsych-survey-likert-preamble, .jspsych-survey-likert-statement { background: #f4f4f4; }
+.jspsych-content form { background: #f4f4f4; padding: 16px 28px; border-radius: 6px; }
+.jspsych-survey-likert-opt-label { font-size: 13px; line-height: 1.2; }
+.page-count { font-size: 14px; color: #555; }
+.form-block { text-align: left; max-width: 760px; }
+.form-block .opt { display: block; margin: 4px 0; }
+.definition { font-style: italic; }
+.form-prompt { text-align: left; }
+.thumb-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; max-width: 960px; }
+.thumb { display: flex; flex-direction: column; align-items: center; cursor: pointer; }
+.thumb img { width: 170px; height: 115px; object-fit: cover; border-radius: 4px; }
+.thumb input { transform: scale(1.4); margin-top: 4px; }
+.test-note { font-size: 13px; color: #333; }
+
+/* let long pages scroll instead of being clipped at the top */
+.jspsych-display-element { overflow-y: auto; }
+.jspsych-content-wrapper { align-items: flex-start; }
+.jspsych-content { margin: auto; padding: 24px 0; }
