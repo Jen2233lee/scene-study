@@ -590,7 +590,7 @@
       const url = COMPLETION_REDIRECT_URL + (POOL_ID ? encodeURIComponent(POOL_ID) : "");
       setTimeout(() => (window.location.href = url), 1500);
     } else {
-      el.innerHTML = TEXT.completion_html(COMPLETION_CODE);
+      el.innerHTML = TEXT.completion_html(subject_id);
     }
   }
 
