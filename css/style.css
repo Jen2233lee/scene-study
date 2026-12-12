@@ -29,3 +29,32 @@ html, body { background: #808080; }
 .jspsych-display-element { overflow-y: auto; }
 .jspsych-content-wrapper { align-items: flex-start; }
 .jspsych-content { margin: auto; padding: 24px 0; }
+/* 調大問卷 Likert scale 圓形按鈕同文字 */
+.jspsych-survey-likert-opts input[type="radio"] {
+  transform: scale(1.6);
+  margin: 8px 0;
+  cursor: pointer;
+}
+.jspsych-survey-likert-opt-label {
+  font-size: 15px;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+/* 調大睇完相之後嘅 7 分評分按鈕 */
+.rate-btn {
+  width: 104px;
+  height: 104px;
+  font-size: 30px;
+}
+.rate-btn .anchor {
+  font-size: 14px;
+}
+
+/* 順手調大其他表單嘅單選/多選掣 */
+.form-block input[type="radio"],
+.form-block input[type="checkbox"] {
+  transform: scale(1.5);
+  margin-right: 8px;
+  cursor: pointer;
+}
