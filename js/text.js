@@ -145,19 +145,19 @@ const TEXT = {
 
   // ---------- general instructions (spec §4.1) ----------
   general_instructions: [
-    "<div class='text-page'><p>In the next part of the study, you will see a series of photographs of outdoor places. Each photograph will appear for 7 seconds, after a small cross (+) in the centre of the screen. You do not need to press anything while the photograph is shown. Please keep your eyes on the screen for the whole time.</p></div>",
-    "<div class='text-page'><p>After each photograph, you will answer four short questions about your experience of it, each on a scale from 1 (not at all) to 7 (very much). One question asks about awe. By awe, we mean a feeling of wonder or of being deeply impressed. There are no right or wrong answers, and you are not expected to feel any particular way about any photograph.</p></div>",
+    "<div class='text-page'><p>In the next part of the study, you will see a series of photographs of outdoor places. Each photograph will appear for <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>7 seconds</b></mark>, after a small cross (+) in the centre of the screen. You <b>do not need to press anything</b> while the photograph is shown. Please <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>keep your eyes on the screen for the whole time</b></mark>.</p></div>",
+    "<div class='text-page'><p>After each photograph, you will answer <b>four short questions</b> about your experience of it, each on a scale from <b>1 (not at all) to 7 (very much)</b>. One question asks about <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>awe</b></mark>. By awe, we mean <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>a feeling of wonder or of being deeply impressed</b></mark>. There are <b>no right or wrong answers</b>, and you are not expected to feel any particular way about any photograph.</p></div>",
   ],
 
   // ---------- condition instruction (spec §4.2) ----------
   condition_heading: "How to view the photographs",
-  condition_instruction: {
+ condition_instruction: {
     savouring:
-      "While viewing each scene, deliberately attend to aspects that you find enjoyable or pleasing. Allow yourself to appreciate these aspects and the positive feelings they evoke, and try to stay with those feelings during the viewing period. There is no requirement to feel positive if the scene does not produce that response. After each image, you will rate your experience of it.",
+      "While viewing each scene, <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>deliberately attend to aspects that you find enjoyable or pleasing</b></mark>. Allow yourself to appreciate these aspects and the positive feelings they evoke, and <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>try to stay with those feelings</b></mark> during the viewing period. There is <b>no requirement to feel positive</b> if the scene does not produce that response. After each image, you will rate your experience of it.",
     feature:
-      "While viewing each scene, attend to its observable visual characteristics, such as colours, shapes, spatial arrangement, and the distribution of objects. Describe these features silently to yourself in a factual way. The task is to observe the visual information rather than deliberately intensify your emotional response. After each image, you will rate your experience of it.",
+      "While viewing each scene, <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>attend to its observable visual characteristics</b></mark>, such as colours, shapes, spatial arrangement, and the distribution of objects. <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>Describe these features silently to yourself in a factual way</b></mark>. The task is to <b>observe the visual information rather than deliberately intensify your emotional response</b>. After each image, you will rate your experience of it.",
     natural:
-      "View each scene as you normally would. There is no particular strategy to use and no requirement to change how you feel. After each image, you will rate your experience of it.",
+      "<mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>View each scene as you normally would</b></mark>. There is <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>no particular strategy to use</b></mark> and <b>no requirement to change how you feel</b>. After each image, you will rate your experience of it.",
   },
 
   // ---------- comprehension (spec §4.3) ----------
@@ -174,10 +174,13 @@ const TEXT = {
   // ---------- practice / reminders (spec §2, §4.4) ----------
   practice_intro: "<p>You will now do 2 practice trials.</p>",
   practice_done: "<p>Practice complete. The main task will now begin.</p>",
-  reminder: {
-    savouring: "Reminder: while each scene is shown, deliberately attend to aspects you find enjoyable or pleasing, and try to stay with any positive feelings they evoke.",
-    feature: "Reminder: while each scene is shown, attend to its visual characteristics, such as colours, shapes and spatial arrangement, and describe them silently in a factual way.",
-    natural: "Reminder: view each scene as you normally would.",
+reminder: {
+    savouring:
+      "<b>Reminder:</b> while each scene is shown, <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>deliberately attend to aspects you find enjoyable or pleasing</b></mark>, and <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>try to stay with any positive feelings they evoke</b></mark>.",
+    feature:
+      "<b>Reminder:</b> while each scene is shown, <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>attend to its visual characteristics</b></mark>, such as colours, shapes and spatial arrangement, and <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>describe them silently in a factual way</b></mark>.",
+    natural:
+      "<b>Reminder:</b> <mark style='background:#fff3a8;padding:1px 4px;border-radius:3px;'><b>view each scene as you normally would</b></mark>.",
   },
   midpoint: "<p>You are halfway through. Take a short break if you need one.</p>",
 
