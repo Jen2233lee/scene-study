@@ -265,7 +265,13 @@ reminder: {
   debrief_btn: "Submit my responses",
 
   // ---------- completion (spec §2 step 22) ----------
-  completion_html: (code) =>
-    `<div class='text-page'><h2>Thank you</h2><p>Your responses have been saved.</p><p>Your completion code is: <b style="font-size:1.4em">${code}</b></p><p>You may now close this page.</p></div>`,
-  redirect_html: "<p>Your responses have been saved. Returning you to the participant pool. Please do not close this page.</p>",
-};
+ completion_html: (code) =>
+    `<video autoplay loop muted playsinline style="position:fixed; top:0; left:0; width:100vw; height:100vh; object-fit:cover; z-index:0;">
+      <source src="img/gemini_generated_video_c6082ea4.mp4" type="video/mp4">
+    </video>
+    <div class='text-page' style="position:relative; z-index:1; background:rgba(255,255,255,0.84); backdrop-filter:blur(6px); padding:32px 36px; border-radius:14px; box-shadow:0 8px 30px rgba(0,0,0,0.18);">
+      <h2>Thank you</h2>
+      <p>Your responses have been saved.</p>
+      <p>Your completion code is: <b style="font-size:1.4em">${code}</b></p>
+      <p>You may now close this page — or take a quiet moment to unwind before you go.</p>
+    </div>`,
