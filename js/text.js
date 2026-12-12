@@ -20,12 +20,37 @@ const TEXT = {
   save_wait: "<p>Saving data. Please do not close this page.</p>",
 
   // ---------- consent (spec §2 step 2) ----------
-  info_sheet_html:
-    "<div class='text-page'><h2>Information Sheet</h2>" +
-    "<p style='color:#b00'>[FILL] Paste the ethics-approved information sheet here, word for word.</p>" +
-    "<h3>Consent</h3>" +
-    "<p style='color:#b00'>[FILL] Paste the ethics-approved consent statements here.</p>" +
-    "<p>Do you agree to take part in this study?</p></div>",
+  info_sheet_html: `
+    <div class='text-page'>
+      <h2>Participant Information Sheet &amp; E-Consent</h2>
+      <p><b>Project Title:</b> Perceptions and Responses to Outdoor Environments</p>
+
+      <h3>Invitation</h3>
+      <p>My name is Lee Yat Ho. I am an undergraduate student at the City University of Hong Kong working with Professor Leung Lap Kwan, Cyrus in the Department of Social and Behavioural Sciences. We would like to invite you to take part in our research study examining how people experience and respond to photographs of outdoor environments, and how these responses relate to individual perspectives and everyday experiences. This project has been approved by the Research Ethics Review Committee of the Department of Social and Behavioural Sciences.</p>
+
+      <h3>What Will Happen</h3>
+      <p>If you agree to participate, you will complete an online study on a desktop or laptop computer. You will answer questionnaires about your current feelings, attitudes, and everyday experiences, and view a series of photographs of natural and built outdoor environments displayed for approximately seven seconds each. You will be given brief instructions on how to view the photographs, and after each photograph you will rate your experience on short seven-point scales. There are no right or wrong answers; we are interested in your personal responses. At the end of the study, you will receive a fuller explanation of the study's specific aims.</p>
+
+      <h3>Time Commitment</h3>
+      <p>Participation involves one session lasting approximately 20 minutes. No follow-up session is required.</p>
+
+      <h3>Participants' Rights</h3>
+      <p>You may stop taking part at any time without explanation, and you have the right to omit or refuse to answer any question. You may request that your responses be withdrawn or destroyed by contacting the researcher and providing your participant identification number. You also have the right to have your questions about the procedures answered (unless doing so would interfere with the study's outcome).</p>
+
+      <h3>Benefits and Risks</h3>
+      <p>There is no guaranteed direct benefit from participation, though your responses may contribute to a better understanding of how people experience outdoor environments. Possible discomforts include temporary eyestrain, tiredness, or mild emotional discomfort. Photographs have been selected to avoid disturbing content, and you may stop at any time if you feel uncomfortable.</p>
+
+      <h3>Cost, Reimbursement, and Confidentiality</h3>
+      <p>Participation is voluntary, with no fee, payment, course credit, or reimbursement. No directly identifying personal information is collected; your responses are recorded under a participant identification number and kept confidential. Access is restricted to the student researcher, faculty supervisor, and authorised oversight personnel. Findings will be reported at the group level in a student dissertation, academic presentations, or publications.</p>
+
+      <h3>For Further Information</h3>
+      <p>If you have any questions, please contact Lee Yat Ho at 95361138 or yatholee2@my.cityu.edu.hk, or Professor Leung Lap Kwan, Cyrus at cyrus.leung@cityu.edu.hk.</p>
+
+      <h3>Consent to Take Part</h3>
+      <p>Please save or print a copy of this information sheet for your reference. Clicking <b>"I agree to take part"</b> below confirms that you have read and understood the above information, that you are at least 18 years of age, and that you agree to participate voluntarily.</p>
+      <p><b>Do you agree to take part in this study?</b></p>
+    </div>
+  `,
   consent_agree: "I agree to take part",
   consent_decline: "I do not agree",
   consent_declined_msg: "<p>Thank you for your interest. You have chosen not to take part. You may now close this page.</p>",
@@ -213,9 +238,27 @@ const TEXT = {
   ],
 
   // ---------- debrief (spec §7) ----------
-  debrief_html:
-    "<div class='text-page'><h2>Debrief</h2>" +
-    "<p style='color:#b00'>[FILL] Paste the ethics-approved debrief text here. It must: explain the random assignment to one of three viewing instructions (savouring, feature-focused viewing, natural viewing); explain that the study examines how viewing instructions, connectedness to nature and savouring beliefs relate to responses to natural and built scenes; state that the task is not a psychological treatment; give researcher, supervisor and ethics contacts; ask participants not to discuss the instructions with potential participants.</p></div>",
+  debrief_html: `
+    <div class='text-page'>
+      <h2>Debriefing Information</h2>
+      <p>Thank you for taking part in this study.</p>
+
+      <h3>Full Purpose of the Study</h3>
+      <p>The full title of this project is <b>Affective and Aesthetic Responses to Positive Natural and Built Scenes: The Roles of Nature Connectedness, Trait Savouring Beliefs, and Savouring Instructions</b>. To avoid influencing how you viewed the photographs, we described the study more broadly at the beginning.</p>
+      <p>In this study, participants were randomly assigned to one of three viewing instruction conditions: <b>savouring</b> (deliberately attending to and appreciating pleasant aspects of each scene), <b>feature-focused viewing</b> (attending to observable visual features in a factual way), or <b>natural viewing</b> (viewing each scene as you normally would). We are examining how these viewing instructions, together with connectedness to nature and trait savouring beliefs, relate to emotional and aesthetic responses to natural and built environments.</p>
+
+      <h3>Important Notes</h3>
+      <p>Please note that this task is for research purposes only and is <b>not a psychological treatment or clinical intervention</b>. Because other people may still participate in this study, we kindly ask that you <b>do not discuss the specific viewing instructions or study hypotheses</b> with potential participants.</p>
+
+      <h3>Questions, Concerns, or Withdrawal</h3>
+      <p>If you have any questions about this study, or if you wish to withdraw your data (please quote your participant identification number), please contact:</p>
+      <ul>
+        <li><b>Student Researcher:</b> Lee Yat Ho (95361138 / yatholee2@my.cityu.edu.hk)</li>
+        <li><b>Faculty Supervisor:</b> Professor Leung Lap Kwan, Cyrus (cyrus.leung@cityu.edu.hk)</li>
+        <li><b>Ethics Approval:</b> Research Ethics Review Committee, Department of Social and Behavioural Sciences, City University of Hong Kong</li>
+      </ul>
+    </div>
+  `,
   debrief_btn: "Submit my responses",
 
   // ---------- completion (spec §2 step 22) ----------
