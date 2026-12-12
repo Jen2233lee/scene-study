@@ -275,3 +275,4 @@ reminder: {
       <p>Your completion code is: <b style="font-size:1.4em">${code}</b></p>
       <p>You may now close this page — or take a quiet moment to unwind before you go.</p>
     </div>`,
+}
